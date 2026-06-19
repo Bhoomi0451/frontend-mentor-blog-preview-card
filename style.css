@@ -1,0 +1,79 @@
+
+
+body{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(47, 88%, 63%);
+   font-family:'Figtree',sans-serif;
+}
+
+
+.card{
+    border-radius: 15px;
+    background-color: hsl(0, 0%, 100%);
+    width: 90%;
+    max-width: 380px;
+    box-shadow: 8px 8px 0 black;
+    border:1px solid black;
+    padding: 24px;
+}
+.card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.headerimg{
+    width: 100%;
+    display: block;
+    border-radius:12px;
+    
+}
+    
+h1{
+    font-size:24px;
+    transition: color 0.2s;
+}
+
+h1:hover{
+    color:hsl(47,88%,63%);
+    cursor:pointer;
+}
+.date{
+    font-size:14px;
+}
+
+.badge{
+    display:inline-block;
+    align-self:flex-start;
+    background-color:hsl(47,88%,63%);
+    padding:6px 12px;
+    border-radius:4px;
+    font-weight:800;
+}
+.para{
+    font-size:16px;
+    color:hsl(0,0%,42%);
+    line-height:1.5;
+}
+.author{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.author img{
+    width:32px;
+    height:32px;
+}
+
+h1,p{
+    margin:0;
+}
+.attribution{
+   display:none;
+}
+.author span{
+    font-weight:800;
+}
